@@ -12,10 +12,6 @@ import edu.unisabana.pizzafactory.model.Factories.PizzaMachineFactory;
 import edu.unisabana.pizzafactory.model.Ingrediente;
 import edu.unisabana.pizzafactory.model.Tamano;
 
-/**
- *
- * @author cesarvefe
- */
 public class PreparadorPizza {
 
     public static void main(String args[]){
